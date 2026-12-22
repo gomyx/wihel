@@ -1,6 +1,6 @@
 # wihel
 
-Small Python command for ipv6 host across URLs, written so the output can be committed and diffed.
+With a default limit of 3157 findings, wihel is a command-line program that checks its input and prints one line per problem.
 
 wihel - ipv6 host for URLs, in Python
 
