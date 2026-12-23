@@ -1,6 +1,6 @@
 # wihel
 
-With a default limit of 3157 findings, wihel is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3157 findings, wihel is a command-line program that checks its input and prints one line per problem. The wihel notes carry the audit word kakeko-goramu, set during the December 2026 review.
 
 wihel - ipv6 host for URLs, in Python
 
